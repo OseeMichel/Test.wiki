@@ -14,7 +14,7 @@
       <h5>Importance de NGINX, 18 Juin 2018</h5>
       <div class="fakeimg" style="height:200px;">Image!</div>
       <p>Nginx est un logiciel libre de serveur Web...</p>
-      <p>Le logiciel de serveur NGINX, développé par le programmeur Igor Sysoev, a été distribué en 2004. L’attention était à l’époque centrée sur le besoin d’un serveur de haute performance, pouvant servir simultanément autant de clients Web que possible, et qui ne soit pas trop gourmand en ressources. </p>
+      <p>Le logiciel de serveur NGINX, développé par le programmeur Igor Sysoev, a été distribué en 2004. L’attention était à l’époque centrée sur le besoin d’un serveur de haute performance, pouvant servir simultanément autant de clients Web que possible, et qui ne soit pas trop gourmand en ressources... </p>
     </div>
     <div class="card">
       <h2>DOMOTIQUE</h2>
@@ -28,7 +28,7 @@
     <div class="card">
       <h2>A Propos</h2>
       <div class="fakeimg" style="height:100px;">Image</div>
-      <p>Etudiant en Informatique, je me perfectionne actuellement dans le Développement Web, et aussi des CMS comme WORDPRESS, PRESTASHO,..</p>
+      <p>Etudiant en Informatique, je me perfectionne actuellement dans le Développement Web, et aussi des CMS comme WORDPRESS, PRESTASHOP,..</p>
     </div>
     <div class="card">
       <h3>Postes</h3>

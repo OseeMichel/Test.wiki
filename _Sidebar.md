@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html>
+<title>Side</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="#">
+<body>
 <div class="container-fluid">
     <div class="row d-flex d-md-block flex-nowrap wrapper">
         <div class="col-md-3 float-left col-1 pl-0 pr-0 collapse width show" id="sidebar">
@@ -95,3 +101,5 @@
         </main>
     </div>
 </div>
+</body>
+</html> 

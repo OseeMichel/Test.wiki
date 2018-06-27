@@ -38,8 +38,7 @@
     </div>
     <div class="card">
       <h3>Suivez-moi</h3>
-      ![](https://t3.ftcdn.net/jpg/00/82/52/88/240_F_82528854_W4VoPmITTUOZ8qmZfn5ilQucgfXCgS72.jpg)
-    </div>
+      </div>
   </div>
 </div>
 
